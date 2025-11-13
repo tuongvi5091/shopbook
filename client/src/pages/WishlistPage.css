@@ -1,0 +1,54 @@
+/* WishlistPage.css */
+
+.wishlist-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #000000;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.book-card {
+  border: 1px solid #ddd;
+  padding: 16px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.book-card img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.book-card button {
+  background-color: #87CEEB;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin: 5px;
+}
+
+.book-card button:hover {
+  background-color: #5F9EA0;
+}
+
+.book-card button:nth-child(5) { /* Xóa button */
+  background-color: #EF4444;
+}
+
+.book-card button:nth-child(5):hover {
+  background-color: #DC2626;
+}

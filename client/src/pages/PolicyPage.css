@@ -1,0 +1,16 @@
+// src/pages/PolicyPage.jsx
+import React from "react";
+
+const PolicyPage = () => (
+  <div>
+    <h1>Chính sách mua hàng</h1>
+    <h3>Đổi trả</h3>
+    <p>Trong vòng 7 ngày kể từ khi nhận hàng...</p>
+    <h3>Giao hàng</h3>
+    <p>Hỗ trợ toàn quốc, phí ship theo khu vực...</p>
+    <h3>Bảo mật</h3>
+    <p>Chúng tôi cam kết bảo mật thông tin khách hàng...</p>
+  </div>
+);
+
+export default PolicyPage;

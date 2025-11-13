@@ -1,0 +1,97 @@
+/* OrderDetails.css */
+
+/* Tổng quát */
+.order-details-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.order-details-container {
+  background-color: #f9f9f9;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.order-summary {
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.order-items h2, .order-info h2 {
+  margin-bottom: 15px;
+  color: #ff6c6b;
+}
+
+.items-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+
+.items-table th, .items-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.items-table th {
+  background-color: #ff6c6b;
+  color: #fff;
+}
+
+.item-image {
+  width: 60px;
+  height: auto;
+  margin-right: 10px;
+}
+
+.item-info {
+  display: inline-block;
+  vertical-align: top;
+}
+
+.order-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.shipping-info, .payment-info {
+  flex: 1;
+  padding: 15px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.order-total {
+  text-align: right;
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+.order-actions {
+  text-align: center;
+}
+
+.track-btn, .cancel-btn {
+  background-color: #ff6c6b;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.track-btn:hover, .cancel-btn:hover {
+  background-color: #e55a5a;
+}
+
+/* Header và Footer được copy từ home, nên CSS của chúng được giữ nguyên từ Home.css */

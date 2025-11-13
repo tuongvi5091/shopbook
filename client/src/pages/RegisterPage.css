@@ -1,0 +1,211 @@
+/* RegisterPage.css */
+
+:root {
+  --primary-color: #87CEEB; /* Màu chủ đạo cho button, link */
+  --background-color: #FFFFFF; /* Nền trắng */
+  --text-color: #F8F9FA; /* Text xám nhạt cho text */
+  --text-dark: #333333; /* Text tối cho một số phần */
+  --gray-light: #E5E7EB; /* Gray nhạt cho border */
+  --error-color: #EF4444; /* Màu lỗi */
+}
+
+.page-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, var(--primary-color), var(--background-color));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+}
+
+.content-container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.auth-form {
+  background-color: var(--background-color);
+  border-radius: 1rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  padding: 32px; /* Tăng padding để form to hơn */
+  width: 100%;
+  max-width: 36rem; /* Tăng max-width để form rộng hơn, vừa mắt */
+  border: 4px double var(--primary-color);
+  position: relative;
+}
+
+.tab-container {
+  display: flex;
+  margin-bottom: 24px;
+}
+
+.tab {
+  flex: 1;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.tab.active {
+  background-color: var(--primary-color);
+  color: white;
+  border-radius: 8px 8px 0 0;
+}
+
+.tab:not(.active) {
+  background-color: #f1f5f9;
+  color: var(--text-dark);
+}
+
+.form-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* Tăng gap để thoáng hơn */
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-label {
+  font-size: 1rem; /* Tăng font label */
+  font-weight: 500;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 14px; /* Tăng padding input */
+  border: 1px solid var(--gray-light);
+  border-radius: 0.75rem;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  font-size: 1rem; /* Tăng font input */
+}
+
+.input-field:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 2px rgba(135, 206, 235, 0.3);
+}
+
+.otp-method {
+  display: flex;
+  gap: 12px; /* Tăng gap */
+  margin-bottom: 20px;
+}
+
+.method-btn {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid var(--gray-light);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 1rem;
+}
+
+.method-btn.active {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.send-otp-btn {
+  background-color: var(--primary-color);
+  color: white;
+  padding: 14px;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 1rem;
+}
+
+.send-otp-btn:hover {
+  background-color: #5F9EA0;
+}
+
+.login-btn {
+  width: 100%;
+  background-color: var(--primary-color);
+  color: white;
+  padding: 14px;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 1rem;
+}
+
+.login-btn:hover {
+  background-color: #5F9EA0;
+}
+
+.login-btn.loading {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.cancel-btn {
+  width: 100%;
+  background-color: #f1f5f9;
+  color: var(--text-dark);
+  padding: 14px;
+  border-radius: 0.75rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 1rem;
+  margin-top: 12px;
+}
+
+.cancel-btn:hover {
+  background-color: #e2e8f0;
+}
+
+.terms-text {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--text-color);
+  margin-top: 16px;
+}
+
+.terms-link {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+.register-text {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--text-color);
+}
+
+.register-link {
+  color: var(--primary-color);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+.error-message {
+  text-align: center;
+  color: var(--error-color);
+  font-size: 0.875rem;
+}
+
+.input-note {
+  font-size: 0.75rem;
+  color: var(--text-color);
+  margin-top: 4px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .auth-form {
+    padding: 24px;
+    max-width: 95%;
+  }
+}

@@ -1,0 +1,141 @@
+/* =============== Order Success Page =============== */
+.order-success {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+
+  /* Animation */
+  opacity: 0;
+  transform: scale(0.95);
+  animation: fadeInScale 0.6s ease forwards;
+}
+
+@keyframes fadeInScale {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.order-success h2 {
+  color: #ff6c6b;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.order-success p {
+  font-size: 16px;
+  margin: 5px 0;
+}
+
+/* --- Info + Summary Box --- */
+.order-info,
+.order-summary {
+  text-align: left;
+  margin-top: 25px;
+  padding: 20px;
+  border: 1px solid #f1f1f1;
+  border-radius: 15px;
+  background: #fafafa;
+  animation: fadeSlideUp 0.8s ease forwards;
+  opacity: 0;
+}
+
+.order-info {
+  animation-delay: 0.2s;
+}
+.order-summary {
+  animation-delay: 0.4s;
+}
+
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- Titles --- */
+.order-info h3,
+.order-summary h3 {
+  color: #ff6c6b;
+  margin-bottom: 10px;
+}
+
+.order-summary ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.order-summary ul li {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+  border-bottom: 1px dashed #eaeaea;
+  font-size: 15px;
+}
+
+.order-summary ul li:last-child {
+  border-bottom: none;
+}
+
+.order-total {
+  color: #ff6c6b;
+  font-size: 20px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* --- Buttons --- */
+.order-actions {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  animation: fadeSlideUp 0.8s ease forwards;
+  animation-delay: 0.6s;
+  opacity: 0;
+}
+
+.order-actions a {
+  display: inline-block;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.btn-home {
+  background: #ff6c6b;
+  color: #fff;
+}
+
+.btn-shop {
+  background: #fff;
+  border: 2px solid #ff6c6b;
+  color: #ff6c6b;
+}
+
+.btn-home:hover {
+  background: #e25554;
+}
+
+.btn-shop:hover {
+  background: #ff6c6b;
+  color: #fff;
+}

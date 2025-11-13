@@ -1,0 +1,20 @@
+/* PerformanceChart.css */
+.performance-dashboard {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 20px;
+  background: #f9f9f9;
+}
+
+.chart-panel {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 16px;
+  flex: 1 1 300px;
+}
+
+.chart-panel.pie {
+  max-width: 300px;
+}

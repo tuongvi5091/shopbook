@@ -1,0 +1,65 @@
+.searchbar-container {
+  position: relative;
+  width: 300px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.results-list {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  right: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  max-height: 250px;
+  overflow-y: auto;
+  z-index: 1000;
+}
+
+.result-item {
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.result-item:hover {
+  background: #f0f0f0;
+}
+
+.result-item img {
+  width: 40px;
+  height: 55px;
+  object-fit: cover;
+  margin-right: 10px;
+  border-radius: 4px;
+}
+
+.result-item .title {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.price {
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+.price .original {
+  text-decoration: line-through;
+  color: #999;
+  margin-left: 5px;
+}
+
+.price .discounted {
+  color: #e60023;
+  font-weight: bold;
+}

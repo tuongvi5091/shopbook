@@ -1,0 +1,91 @@
+.order-tracking {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.tracking-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  padding: 30px;
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+}
+
+.tracking-card h2 {
+  color: #ff6c6b;
+  margin-bottom: 30px;
+}
+
+.tracking-steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.tracking-steps::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  left: 50px;
+  right: 50px;
+  height: 4px;
+  background: #ddd;
+  z-index: 0;
+}
+
+.step {
+  position: relative;
+  text-align: center;
+  z-index: 1;
+  flex: 1;
+}
+
+.step .circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ddd;
+  color: #fff;
+  margin: 0 auto 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.step.active .circle {
+  background: #ff6c6b;
+}
+
+.step.done .circle {
+  background: #4caf50;
+}
+
+.step p {
+  font-size: 14px;
+  color: #555;
+}
+
+.tracking-actions {
+  margin-top: 20px;
+}
+
+.btn-home {
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  background: #ff6c6b;
+  color: #fff;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.btn-home:hover {
+  background: #e95c5b;
+}

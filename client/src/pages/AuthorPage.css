@@ -1,0 +1,339 @@
+/* LoginPage.css */
+:root {
+  --primary-color: #C92127; /* Màu chủ đạo mới từ Fahasa (red) cho button, link */
+  --background-color: #FFFFFF; /* Nền trắng */
+  --text-color: #6B7280; /* Text xám trung bình cho dễ đọc hơn */
+  --text-dark: #1F2937; /* Text tối cho tiêu đề và label */
+  --gray-light: #E5E7EB; /* Gray nhạt cho border */
+  --error-color: #EF4444; /* Màu lỗi đỏ để nổi bật */
+  --font-size-base: 1rem; /* Font base */
+  --spacing-base: 1.5rem; /* Spacing base */
+}
+
+.page-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, var(--primary-color), var(--background-color));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: var(--spacing-base);
+  overflow: hidden;
+  margin: 0;
+}
+
+.content-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.auth-form {
+  background-color: var(--background-color);
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  padding: calc(var(--spacing-base) * 1.5);
+  width: 100%;
+  max-width: 32rem;
+  border: 4px double var(--primary-color);
+  position: relative;
+  animation: fadeInUp 0.8s ease-out forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.close-btn {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 2rem;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: color 0.3s, transform 0.3s;
+  background: none;
+}
+
+.close-btn:hover {
+  color: var(--primary-color);
+  transform: rotate(90deg);
+}
+
+.tab-container {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: var(--spacing-base);
+}
+
+.tab {
+  padding: 0.75rem 1.5rem;
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--text-dark);
+  background: none;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s, border-bottom 0.3s;
+  border-bottom: 2px solid transparent;
+}
+
+.tab.active {
+  color: var(--primary-color);
+  border-bottom: 2px solid var(--primary-color);
+}
+
+.form-content {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing-base) * 1.5);
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.input-label {
+  font-size: var(--font-size-base);
+  font-weight: 600;
+  color: var(--text-dark);
+  text-align: left;
+  margin-bottom: 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.input-field {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid var(--gray-light);
+  border-radius: 1rem;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+  font-size: var(--font-size-base);
+  color: var(--text-dark);
+}
+
+.input-field:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(201, 33, 39, 0.3); /* Adjusted for new primary color opacity */
+  transform: scale(1.02);
+}
+
+.input-field::placeholder {
+  color: var(--text-color);
+  opacity: 0.8;
+}
+
+.pr-10 {
+  padding-right: 3rem;
+}
+
+.relative {
+  position: relative;
+}
+
+.password-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.forgot-password {
+  font-size: var(--font-size-base);
+  color: var(--primary-color);
+  text-decoration: none;
+  transition: text-decoration 0.3s, color 0.3s, transform 0.3s;
+  cursor: pointer;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+  color: #A71B21; /* Darkened version of primary for hover */
+  transform: translateX(5px);
+}
+
+.show-password {
+  position: absolute;
+  right: 1rem;
+  font-size: 1.5rem;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.show-password:hover {
+  color: var(--primary-color);
+  transform: scale(1.2);
+}
+
+.login-btn {
+  width: 100%;
+  background-color: var(--primary-color);
+  color: var(--background-color);
+  padding: 1rem 0;
+  border-radius: 1rem;
+  font-weight: bold;
+  font-size: var(--font-size-base);
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #A71B21; /* Darkened primary for hover */
+  transform: scale(1.05);
+}
+
+.login-btn.loading {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.register-text {
+  text-align: center;
+  font-size: var(--font-size-base);
+  color: var(--text-color);
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.register-link {
+  color: var(--primary-color);
+  font-weight: 600;
+  text-decoration: none;
+  transition: text-decoration 0.3s, color 0.3s, transform 0.3s;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+  color: #A71B21; /* Darkened primary for hover */
+  transform: translateX(5px);
+}
+
+.error-message {
+  text-align: center;
+  color: var(--error-color);
+  font-size: var(--font-size-base);
+  font-weight: 500;
+  margin-top: -1rem;
+  animation: shake 0.5s;
+}
+
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
+
+.otp-method {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: var(--spacing-base);
+}
+
+.method-btn {
+  padding: 0.75rem 1.5rem;
+  font-size: var(--font-size-base);
+  color: var(--text-dark);
+  background: var(--gray-light);
+  border: none;
+  border-radius: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.method-btn.active {
+  background-color: var(--primary-color);
+  color: var(--background-color);
+}
+
+.send-otp-btn {
+  width: 100%;
+  background-color: var(--primary-color);
+  color: var(--background-color);
+  padding: 1rem 0;
+  border-radius: 1rem;
+  font-weight: bold;
+  font-size: var(--font-size-base);
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.send-otp-btn:hover {
+  background-color: #A71B21;
+  transform: scale(1.05);
+}
+
+.cancel-btn {
+  width: 100%;
+  background-color: var(--gray-light);
+  color: var(--text-dark);
+  padding: 1rem 0;
+  border-radius: 1rem;
+  font-weight: bold;
+  font-size: var(--font-size-base);
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+  margin-top: 1rem;
+}
+
+.cancel-btn:hover {
+  background-color: #D1D5DB;
+  transform: scale(1.05);
+}
+
+.terms-text {
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--text-color);
+  margin-top: 1rem;
+}
+
+.terms-link {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+.input-note {
+  font-size: 0.875rem;
+  color: var(--text-color);
+  margin-top: 0.5rem;
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width: 768px) {
+  .auth-form {
+    padding: var(--spacing-base);
+    max-width: 90%;
+  }
+  .tab {
+    padding: 0.5rem 1rem;
+  }
+  .input-field {
+    padding: 0.875rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .input-label,
+  .forgot-password,
+  .register-text {
+    font-size: 0.875rem;
+  }
+  .login-btn {
+    padding: 0.875rem 0;
+  }
+}

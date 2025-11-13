@@ -1,0 +1,112 @@
+/* Cart.css - Tham khảo từ Tiki/Fahasa/Vinabook, màu chủ đạo #87CEEB */
+
+.cart-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  color: #333;
+}
+
+h1 {
+  text-align: center;
+  color: #87CEEB;
+}
+
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.cart-item {
+  display: flex;
+  gap: 20px;
+  border-bottom: 1px solid #87CEEB;
+  padding-bottom: 20px;
+}
+
+.cart-image {
+  width: 100px;
+  height: auto;
+}
+
+.cart-info {
+  flex: 1;
+}
+
+.quantity {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.quantity button {
+  background-color: #87CEEB;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.quantity button:disabled {
+  background-color: #ccc;
+}
+
+.remove-btn {
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.cart-summary {
+  margin-top: 30px;
+  padding: 20px;
+  border: 1px solid #87CEEB;
+  background-color: #f9f9f9;
+}
+
+.coupon-section {
+  display: flex;
+  gap: 10px;
+}
+
+.coupon-section input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #87CEEB;
+}
+
+.coupon-section button {
+  background-color: #87CEEB;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.checkout-section {
+  margin-top: 20px;
+}
+
+.checkout-section input, .checkout-section select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #87CEEB;
+}
+
+.checkout-btn {
+  background-color: #87CEEB;
+  color: white;
+  border: none;
+  padding: 15px;
+  width: 100%;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.checkout-btn:hover {
+  background-color: #5F9EA0;
+}

@@ -1,0 +1,235 @@
+.checkout-container {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.checkout-content {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+/* ========== FORM BÊN TRÁI ========== */
+.checkout-form {
+  flex: 2;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.checkout-form h3 {
+  color: #ff6c6b;
+  font-size: 18px;
+  border-bottom: 2px solid #ffe0df;
+  padding-bottom: 6px;
+  margin-bottom: 8px;
+}
+
+.checkout-form input,
+.checkout-form textarea,
+.checkout-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.checkout-form input:focus,
+.checkout-form textarea:focus,
+.checkout-form select:focus {
+  border-color: #ff6c6b;
+  box-shadow: 0 0 0 2px rgba(255, 108, 107, 0.2);
+  outline: none;
+}
+
+.checkout-form textarea {
+  min-height: 80px;
+}
+
+/* Nhóm radio payment */
+.payment-methods {
+  display: flex;
+  flex-direction: row;   /* đổi từ column sang row */
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.payment-methods label {
+  flex: 1;
+  background: #fff;
+  border: 2px solid #eee;
+  border-radius: 12px;
+  padding: 16px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column; /* icon và text xuống hàng */
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  position: relative;
+}
+
+.payment-methods input[type="radio"] {
+  accent-color: #ff6c6b;
+}
+
+.payment-methods label:hover {
+  border-color: #ff6c6b;
+  background: #fff7f7;
+  transform: translateY(-2px);
+}
+
+/* Box giảm giá */
+.discount-box {
+  display: flex;
+  gap: 10px;
+}
+
+.discount-box input {
+  flex: 1;
+}
+
+.discount-box button {
+  padding: 10px 18px;
+  background: #ff6c6b;
+  border: none;
+  color: #fff;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.discount-box button:hover {
+  background: #e95c5b;
+}
+
+.agree-policy {
+  display: flex;
+  justify-content: center; /* căn giữa ngang */
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #444;
+  margin-top: 10px;
+}
+
+.agree-policy a {
+  color: #ff6c6b;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.agree-policy a:hover {
+  text-decoration: underline;
+}
+
+.checkout-btn {
+  background: #ff6c6b;
+  color: white;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.checkout-btn:hover {
+  background: #e95c5b;
+}
+
+/* ========== BÊN PHẢI - TÓM TẮT ========== */
+.checkout-summary {
+  flex: 1;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+.checkout-summary h3 {
+  color: #ff6c6b;
+  font-size: 18px;
+  border-bottom: 2px solid #ffe0df;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
+
+.checkout-summary ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px 0;
+}
+
+.checkout-summary li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.checkout-total p {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.checkout-grand-total {
+  font-size: 18px;
+  color: #ff6c6b;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.secure-payment {
+  margin-top: 18px;
+  font-size: 14px;
+  color: #666;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.agree-policy input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  accent-color: #ff6c6b;
+  cursor: pointer;
+}
+.payment-methods input[type="radio"] {
+  display: none; /* ẩn radio mặc định */
+}
+.payment-methods input[type="radio"]:checked + span {
+  color: #ff6c6b;
+  font-weight: 600;
+}
+
+.payment-methods input[type="radio"]:checked ~ label,
+.payment-methods label:has(input[type="radio"]:checked) {
+  border-color: #ff6c6b;
+  background: #fff0f0;
+  box-shadow: 0 0 6px rgba(255,108,107,0.5);
+  transform: translateY(-2px);
+}
+/* style icon/text trong label */
+.payment-methods label span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
